@@ -1,6 +1,7 @@
 POST http://localhost:8081/invoices
-Accept: application/json
 Content-Type: application/json
+Accept: application/json
+Cache-Control: no-cache
 
 {   "amount": 10,   "user_id": "peppaPig" }
 
