@@ -1,6 +1,6 @@
-package com.marcobehler.myfancypdfinvoices.service;
+package com.marcobehler.myfancypdfinvoices_springboot.service;
 
-import com.marcobehler.myfancypdfinvoices.model.User;
+import com.marcobehler.myfancypdfinvoices_springboot.model.User;
 
 import java.util.UUID;
 

@@ -1,4 +1,4 @@
-package com.marcobehler.myfancypdfinvoices.model;
+package com.marcobehler.myfancypdfinvoices_springboot.model;
 
 public class User {
     //Simple POJO class with two fields id and name, along with their getters and setters. It also has a default constructor and a parameterized constructor to initialize the fields.

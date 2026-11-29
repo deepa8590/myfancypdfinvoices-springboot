@@ -1,10 +1,10 @@
-package com.marcobehler.myfancypdfinvoices.springboot.service;
+package com.marcobehler.myfancypdfinvoices_springboot.service;
 
 import org.springframework.beans.factory.annotation.Value;
 import org.springframework.stereotype.Component;
 
-import com.marcobehler.myfancypdfinvoices.model.Invoice;
-import com.marcobehler.myfancypdfinvoices.model.User;
+import com.marcobehler.myfancypdfinvoices_springboot.model.Invoice;
+import com.marcobehler.myfancypdfinvoices_springboot.model.User;
 
 import jakarta.annotation.PostConstruct;
 import jakarta.annotation.PreDestroy;

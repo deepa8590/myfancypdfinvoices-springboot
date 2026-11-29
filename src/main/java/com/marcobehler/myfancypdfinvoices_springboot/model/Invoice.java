@@ -1,4 +1,4 @@
-package com.marcobehler.myfancypdfinvoices.model;
+package com.marcobehler.myfancypdfinvoices_springboot.model;
 
 import java.util.UUID;
 

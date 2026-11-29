@@ -31,3 +31,8 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Metals ###
+.metals/.reports/
+.metals/metals.log
+.metals/metals.mv.db

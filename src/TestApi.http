@@ -1,0 +1,9 @@
+POST http://localhost:8081/invoices
+Accept: application/json
+Content-Type: application/json
+
+{   "amount": 10,   "user_id": "peppaPig" }
+
+###
+GET http://localhost:8081/invoices
+Accept: application/xml

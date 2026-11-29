@@ -1,11 +1,17 @@
 package com.marcobehler.myfancypdfinvoices_springboot.web;
 
+import java.util.List;
+
+import org.springframework.web.bind.annotation.GetMapping;
 import org.springframework.web.bind.annotation.PostMapping;
 import org.springframework.web.bind.annotation.RequestBody;
-import org.springframework.web.bind.annotation.RequestParam;
 import org.springframework.web.bind.annotation.RestController;
 
-import com.marcobehler.myfancypdfinvoices.springboot.service.InvoiceService;
+import com.marcobehler.myfancypdfinvoices_springboot.dto.InvoiceDto;
+import com.marcobehler.myfancypdfinvoices_springboot.model.Invoice;
+import com.marcobehler.myfancypdfinvoices_springboot.service.InvoiceService;
+
+import jakarta.validation.Valid;
 
 @RestController 
 public class InvoicesController {
@@ -21,7 +27,7 @@ public class InvoicesController {
     }
 
     @PostMapping("/invoices")
-    public Invoice create(@valid @RequestBody InvoiceDto invoiceDto) {
+    public Invoice create(@Valid @RequestBody InvoiceDto invoiceDto) {
         return invoiceService.create(invoiceDto.getUserId(), invoiceDto.getAmount());
     }
     
