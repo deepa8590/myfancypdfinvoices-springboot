@@ -8,3 +8,7 @@ Cache-Control: no-cache
 ###
 GET http://localhost:8081/invoices
 Accept: application/xml
+
+###
+GET http://localhost:8081/invoices/user/johnny
+Accept: application/json
