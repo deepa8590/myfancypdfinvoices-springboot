@@ -36,3 +36,4 @@ build/
 .metals/.reports/
 .metals/metals.log
 .metals/metals.mv.db
+.metals/metals.lock.db

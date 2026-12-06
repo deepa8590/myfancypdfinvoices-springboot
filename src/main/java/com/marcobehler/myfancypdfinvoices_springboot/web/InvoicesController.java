@@ -22,7 +22,7 @@ public class InvoicesController {
     }
 
     @GetMapping("/invoices")
-    public List<Invoice> findAll() {
+    public Iterable<Invoice> findAll() {
         return invoiceService.findAll();
     }
 

@@ -2,11 +2,18 @@ package com.marcobehler.myfancypdfinvoices_springboot.model;
 
 import java.util.UUID;
 
+import org.springframework.data.annotation.Id;
+import org.springframework.data.relational.core.mapping.Table;
+
 import com.fasterxml.jackson.annotation.JsonProperty;
 
+@Table ("invoices")
 public class Invoice {
-
-    private String id, userId, pdfUrl;
+    @Id 
+    private String id;
+    
+    private String userId;
+    private String pdfUrl;
 
     private Integer amount;
 
